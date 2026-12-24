@@ -1,0 +1,16 @@
+:host { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 1rem; background: #0b3d2e; color: #fff; }
+.left, .right { display: flex; align-items: center; gap: 0.75rem; }
+img { height: 36px; }
+.icon { width: 40px; height: 40px; border: 0; border-radius: 8px; background: none; color: #fff; font-size: 1.4rem; cursor: pointer; }
+
+#user-menu {
+  position: fixed;
+  inset: 64px 1rem auto auto;
+  margin: 0;
+  padding: 0.5rem;
+  min-width: 180px;
+  border: 1px solid #d6dfda;
+  border-radius: 8px;
+
+  a, button { display: block; width: 100%; padding: 0.6rem; border: 0; background: none; color: #000; font: inherit; text-align: left; text-decoration: none; cursor: pointer; }
+}

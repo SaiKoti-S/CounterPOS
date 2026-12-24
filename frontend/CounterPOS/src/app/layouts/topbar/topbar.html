@@ -1,1 +1,16 @@
-<p>topbar works!</p>
+<div class="left">
+  <button type="button" class="icon" popovertarget="main-menu" aria-label="Open menu">☰</button>
+  <img src="counterpos-logo.png" alt="CounterPOS" />
+</div>
+
+<div class="right">
+  <span>Alex Kim</span>
+  <button type="button" class="icon" popovertarget="user-menu" aria-label="Account options">⋮</button>
+</div>
+
+
+<div id="user-menu" #menu popover>
+  <a routerLink="/account" (click)="menu.hidePopover()">My profile</a>
+  <a routerLink="/settings" (click)="menu.hidePopover()">Settings</a>
+  <button type="button" (click)="logout()">Log out</button>
+</div>

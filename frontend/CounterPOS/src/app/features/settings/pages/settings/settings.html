@@ -1,0 +1,26 @@
+<h1>Settings</h1>
+
+<form class="card">
+    <h2>Store</h2>
+    <label>Store name <input name="storeName" value="CounterPOS" /></label>
+    <label>Phone <input name="phone" type="tel" value="555-0100" /></label>
+    <label>Address <input name="address" value="12 Main Street" /></label>
+    <label>Logo <input name="logo" type="file" accept="image/*" /></label>
+</form>
+
+<form class="card">
+    <h2>Sales</h2>
+    <label>Currency
+        <select name="currency">
+            <option>USD ($)</option>
+            <option>EUR (€)</option>
+            <option>GBP (£)</option>
+        </select>
+    </label>
+    <label>Tax rate (%) <input name="tax" type="number" value="8" min="0" step="0.01" /></label>
+    <label>Low stock alert at <input name="lowStock" type="number" value="10" min="0" /></label>
+    <label class="check"><input name="askCustomer" type="checkbox" /> Ask for a customer on each sale</label>
+    <label class="check"><input name="autoPrint" type="checkbox" checked /> Print the receipt after each sale</label>
+</form>
+
+<button type="button">Save settings</button>

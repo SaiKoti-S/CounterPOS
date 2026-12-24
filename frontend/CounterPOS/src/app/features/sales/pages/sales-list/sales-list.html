@@ -1,0 +1,21 @@
+<h1>Sales</h1>
+
+<div class="filters">
+  <input type="search" placeholder="Search order number" aria-label="Search order number" />
+  <input type="date" aria-label="Sale date" />
+  <select aria-label="Payment type">
+    <option>All payments</option>
+    <option>Cash</option>
+    <option>Card</option>
+  </select>
+</div>
+
+<div class="card">
+  <table>
+    <tr><th>Order</th><th>Date</th><th>Cashier</th><th>Items</th><th>Payment</th><th>Total</th><th>Status</th><th></th></tr>
+    <tr><td>#1086</td><td>24 Dec, 14:32</td><td>Alex Kim</td><td>4</td><td>Card</td><td>$14.85</td><td><span class="status">Paid</span></td><td><a routerLink="/sales/1086">View</a></td></tr>
+    <tr><td>#1085</td><td>24 Dec, 14:18</td><td>Alex Kim</td><td>2</td><td>Cash</td><td>$6.50</td><td><span class="status">Paid</span></td><td><a routerLink="/sales/1085">View</a></td></tr>
+    <tr><td>#1084</td><td>24 Dec, 13:57</td><td>Sam Lee</td><td>5</td><td>Card</td><td>$22.00</td><td><span class="status refunded">Refunded</span></td><td><a routerLink="/sales/1084">View</a></td></tr>
+    <tr><td>#1083</td><td>24 Dec, 13:40</td><td>Sam Lee</td><td>3</td><td>Cash</td><td>$9.75</td><td><span class="status">Paid</span></td><td><a routerLink="/sales/1083">View</a></td></tr>
+  </table>
+</div>

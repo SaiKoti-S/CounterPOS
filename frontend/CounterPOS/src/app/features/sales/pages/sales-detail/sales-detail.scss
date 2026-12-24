@@ -1,0 +1,104 @@
+.back {
+    color: #0b3d2e;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+h1 {
+    margin: 0;
+    color: #0b3d2e;
+}
+
+h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.1rem;
+}
+
+.status {
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    background: #b7e4a8;
+    color: #000;
+    font-size: 0.875rem;
+    vertical-align: middle;
+}
+
+.actions {
+    display: flex;
+    gap: 0.75rem;
+}
+
+button {
+    padding: 0.7rem 1.1rem;
+    border: 2px solid #0b3d2e;
+    border-radius: 8px;
+    background: #0b3d2e;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+button.outline {
+    background: #fff;
+    color: #0b3d2e;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 1rem;
+    align-items: start;
+}
+
+.card {
+    padding: 1.25rem;
+    background: #fff;
+    border: 1px solid #d6dfda;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 0.7rem 0.5rem;
+    text-align: left;
+    border-bottom: 1px solid #d6dfda;
+}
+
+th {
+    color: #4a5a52;
+    font-weight: 500;
+}
+
+aside p {
+    display: flex;
+    justify-content: space-between;
+    margin: 0.5rem 0;
+}
+
+.total {
+    padding-top: 0.6rem;
+    border-top: 2px solid #000;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+@media (max-width: 900px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,21 @@
+<a class="back" routerLink="/users">← Back to users</a>
+<h1>Add user</h1>
+
+<form class="card">
+    <label class="wide">Full name <input name="name" autocomplete="off" /></label>
+    <label>Username <input name="username" autocomplete="off" /></label>
+    <label>Role
+        <select name="role">
+            <option>Cashier</option>
+            <option>Manager</option>
+            <option>Admin</option>
+        </select>
+    </label>
+    <label>Password <input name="password" type="password" autocomplete="new-password" /></label>
+    <label>Confirm password <input name="confirm" type="password" autocomplete="new-password" /></label>
+
+    <div class="actions wide">
+        <a routerLink="/users">Cancel</a>
+        <button type="button">Save user</button>
+    </div>
+</form>

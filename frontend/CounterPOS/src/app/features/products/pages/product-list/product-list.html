@@ -1,1 +1,68 @@
-<p>product-list works!</p>
+<header>
+    <h1>Products</h1>
+    <a class="add" routerLink="/products/new">+ Add new product</a>
+</header>
+
+<div class="filters">
+    <input type="search" placeholder="Search name or barcode" aria-label="Search products" />
+    <select aria-label="Category">
+        <option>All categories</option>
+        <option>Drinks</option>
+        <option>Bakery</option>
+        <option>Food</option>
+    </select>
+</div>
+
+<div class="card">
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Barcode</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th>Stock</th>
+        </tr>
+        <tr>
+            <td>Coffee</td>
+            <td>100001</td>
+            <td>Drinks</td>
+            <td>$3.50</td>
+            <td>120</td>
+        </tr>
+        <tr>
+            <td>Orange juice</td>
+            <td>100002</td>
+            <td>Drinks</td>
+            <td>$4.00</td>
+            <td>35</td>
+        </tr>
+        <tr>
+            <td>Croissant</td>
+            <td>100003</td>
+            <td>Bakery</td>
+            <td>$2.75</td>
+            <td>18</td>
+        </tr>
+        <tr>
+            <td>Muffin</td>
+            <td>100004</td>
+            <td>Bakery</td>
+            <td>$3.00</td>
+            <td class="low">4</td>
+        </tr>
+        <tr>
+            <td>Sandwich</td>
+            <td>100005</td>
+            <td>Food</td>
+            <td>$6.50</td>
+            <td>12</td>
+        </tr>
+        <tr>
+            <td>Salad</td>
+            <td>100006</td>
+            <td>Food</td>
+            <td>$7.25</td>
+            <td class="low">9</td>
+        </tr>
+    </table>
+</div>

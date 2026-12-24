@@ -1,0 +1,24 @@
+:host {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 250px;
+  height: 100%;
+  margin: 0;
+  padding: 1rem 0.75rem;
+  border: 0;
+  overflow-y: auto;
+  background: #0b3d2e;
+}
+:host::backdrop { background: rgb(0 0 0 / 40%); }
+
+.close { display: block; margin: 0 0 0.5rem auto; border: 0; background: none; color: #fff; font-size: 1.25rem; cursor: pointer; }
+nav { display: grid; gap: 0.25rem; }
+
+a {
+  padding: 0.75rem;
+  border-radius: 8px;
+  color: #fff;
+  text-decoration: none;
+  &:hover { background: rgb(255 255 255 / 10%); }
+  &.active { background: #b7e4a8; color: #000; font-weight: 600; }
+}

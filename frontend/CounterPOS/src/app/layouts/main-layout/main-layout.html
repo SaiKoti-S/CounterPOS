@@ -1,11 +1,9 @@
-<app-sidebar />
+<app-sidebar id="main-menu" popover (click)="$any($event.target).closest('a') && $any($event.currentTarget).hidePopover()" />
 
 <div class="main-content">
   <app-topbar />
-
   <main class="page-content">
     <router-outlet />
   </main>
-
   <app-footer />
 </div>

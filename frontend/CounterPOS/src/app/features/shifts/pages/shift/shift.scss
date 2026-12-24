@@ -1,0 +1,102 @@
+h1 {
+    margin: 0 0 1.25rem;
+    color: #0b3d2e;
+}
+
+h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.1rem;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.card {
+    padding: 1.25rem;
+    background: #fff;
+    border: 1px solid #d6dfda;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+p {
+    display: flex;
+    justify-content: space-between;
+    margin: 0.5rem 0;
+}
+
+.total {
+    padding-top: 0.6rem;
+    border-top: 2px solid #000;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+form {
+    display: grid;
+    gap: 0.75rem;
+    align-content: start;
+}
+
+form h2 {
+    margin: 0;
+}
+
+label {
+    display: grid;
+    gap: 0.35rem;
+    font-weight: 500;
+}
+
+input,
+textarea {
+    padding: 0.65rem 0.75rem;
+    border: 2px solid #4a5a52;
+    border-radius: 8px;
+    font: inherit;
+}
+
+button {
+    padding: 0.8rem;
+    border: 0;
+    border-radius: 8px;
+    background: #0b3d2e;
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+th,
+td {
+    padding: 0.65rem 0.5rem;
+    text-align: left;
+    border-bottom: 1px solid #d6dfda;
+}
+
+th {
+    color: #4a5a52;
+    font-weight: 500;
+}
+
+.short {
+    color: #b3261e;
+    font-weight: 700;
+}
+
+.status {
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    background: #b7e4a8;
+    font-size: 0.875rem;
+}

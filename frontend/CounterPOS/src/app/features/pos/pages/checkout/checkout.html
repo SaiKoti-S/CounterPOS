@@ -1,1 +1,32 @@
-<p>checkout works!</p>
+<div class="pos">
+  <section class="left">
+    <input class="scan" type="text" placeholder="Scan barcode or type code" aria-label="Barcode" autofocus />
+
+    <div class="card items">
+      <table>
+        <tr><th>Item</th><th>Qty</th><th>Price</th><th>Total</th><th></th></tr>
+        <tr><td>Coffee</td><td><input type="number" value="2" min="1" aria-label="Coffee quantity" /></td><td>$3.50</td><td>$7.00</td><td><button type="button" aria-label="Remove Coffee">✕</button></td></tr>
+        <tr><td>Croissant</td><td><input type="number" value="1" min="1" aria-label="Croissant quantity" /></td><td>$2.75</td><td>$2.75</td><td><button type="button" aria-label="Remove Croissant">✕</button></td></tr>
+      </table>
+    </div>
+
+    <h2>Frequent items</h2>
+    <div class="frequent">
+      <button type="button">Coffee<strong>$3.50</strong></button>
+      <button type="button">Muffin<strong>$3.00</strong></button>
+      <button type="button">Sandwich<strong>$6.50</strong></button>
+      <button type="button">Orange juice<strong>$4.00</strong></button>
+    </div>
+  </section>
+
+  <aside class="card">
+    <h2>Bill</h2>
+    <p><span>Subtotal</span><span>$9.75</span></p>
+    <p><span>Tax (8%)</span><span>$0.78</span></p>
+    <p class="total"><span>Total</span><span>$10.53</span></p>
+    <button type="button" class="primary">Complete sale</button>
+    <button type="button">Print bill</button>
+    <button type="button">Hold</button>
+    <button type="button">Cancel sale</button>
+  </aside>
+</div>

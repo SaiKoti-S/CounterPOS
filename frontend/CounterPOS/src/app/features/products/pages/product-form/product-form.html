@@ -1,0 +1,24 @@
+<a class="back" routerLink="/products">← Back to products</a>
+<h1>Add new product</h1>
+
+<form class="card">
+    <label class="wide">Product name <input name="name" placeholder="e.g. Coffee" /></label>
+    <label>Barcode <input name="barcode" placeholder="Scan or type" /></label>
+    <label>Category
+        <select name="category">
+            <option>Drinks</option>
+            <option>Bakery</option>
+            <option>Food</option>
+        </select>
+    </label>
+    <label>Selling price <input name="price" type="number" min="0" step="0.01" /></label>
+    <label>Cost price <input name="cost" type="number" min="0" step="0.01" /></label>
+    <label>Stock quantity <input name="stock" type="number" min="0" /></label>
+    <label>Low stock alert at <input name="alert" type="number" min="0" value="10" /></label>
+    <label class="wide">Description <textarea name="description" rows="3"></textarea></label>
+
+    <div class="actions wide">
+        <a routerLink="/products">Cancel</a>
+        <button type="button">Save product</button>
+    </div>
+</form>

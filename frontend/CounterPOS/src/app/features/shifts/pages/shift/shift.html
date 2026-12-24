@@ -1,0 +1,47 @@
+<h1>Shifts</h1>
+
+<div class="layout">
+    <section class="card">
+        <h2>Current shift <span class="status">Open</span></h2>
+        <p><span>Cashier</span><span>Alex Kim</span></p>
+        <p><span>Opened</span><span>24 Dec, 09:00</span></p>
+        <p><span>Opening float</span><span>$100.00</span></p>
+        <p><span>Cash sales</span><span>$412.50</span></p>
+        <p><span>Cash paid out</span><span>−$20.00</span></p>
+        <p class="total"><span>Expected in drawer</span><span>$492.50</span></p>
+    </section>
+
+    <form class="card">
+        <h2>Close shift</h2>
+        <label>Counted cash <input name="counted" type="number" min="0" step="0.01" placeholder="0.00" /></label>
+        <label>Notes <textarea name="notes" rows="3"></textarea></label>
+        <button type="button">Close shift</button>
+    </form>
+</div>
+
+<section class="card">
+    <h2>Past shifts</h2>
+    <table>
+        <tr>
+            <th>Date</th>
+            <th>Cashier</th>
+            <th>Expected</th>
+            <th>Counted</th>
+            <th>Difference</th>
+        </tr>
+        <tr>
+            <td>23 Dec</td>
+            <td>Sam Lee</td>
+            <td>$530.00</td>
+            <td>$530.00</td>
+            <td>$0.00</td>
+        </tr>
+        <tr>
+            <td>22 Dec</td>
+            <td>Alex Kim</td>
+            <td>$468.25</td>
+            <td>$466.25</td>
+            <td class="short">−$2.00</td>
+        </tr>
+    </table>
+</section>
