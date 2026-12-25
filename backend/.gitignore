@@ -1,0 +1,31 @@
+# Build output
+target/
+bin/
+*.class
+
+# Database and secrets
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.env
+
+# Eclipse / STS
+.metadata/
+.classpath
+.project
+.settings/
+.apt_generated
+.factorypath
+.springBeans
+.sts4-cache
+
+# Other editors and system files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Logs
+*.log

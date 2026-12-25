@@ -6,6 +6,22 @@ header {
     gap: 1rem;
     margin-bottom: 1.25rem;
 }
+.search {
+    box-sizing: border-box;
+    width: 100%;
+    height: 44px;
+    margin-bottom: 1rem;
+    padding: 0 0.75rem;
+    border: 2px solid #4a5a52;
+    border-radius: 8px;
+    font: inherit;
+}
+button.link {
+    padding: 0.25rem 0.5rem;
+    background: none;
+    color: #0b3d2e;
+}
+
 
 h1 {
     margin: 0;
@@ -23,22 +39,9 @@ button {
     cursor: pointer;
 }
 
-button.link {
-    padding: 0.25rem 0.5rem;
-    background: none;
-    color: #0b3d2e;
-}
 
-.search {
-    box-sizing: border-box;
-    width: 100%;
-    height: 44px;
-    margin-bottom: 1rem;
-    padding: 0 0.75rem;
-    border: 2px solid #4a5a52;
-    border-radius: 8px;
-    font: inherit;
-}
+
+
 
 .card {
     padding: 1.25rem;

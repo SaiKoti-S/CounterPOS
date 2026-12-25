@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { NonNullableFormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Router } from '@angular/router';
 
@@ -19,12 +19,19 @@ export class Login {
     password: ['', Validators.required],
   });
 
+  readonly error = signal('');
+
   onLogin(): void {
     if (this.form.invalid) {
       this.form.markAllAsTouched();
       return;
     }
-    this.authService.login(); // demo only
-    this.router.navigate(['/dashboard']);
+    this.error.set('');
+    const { username, password } = this.form.getRawValue();
+    this.authService.login(username, password).subscribe({
+      next: () => this.router.navigate(['/dashboard']),
+      error: err => this.error.set(
+        err.status === 401 ? 'Wrong username or password.' : 'Cannot reach the server.'),
+    });
   }
 }

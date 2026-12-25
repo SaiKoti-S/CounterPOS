@@ -1,32 +1,41 @@
 <h1>Dashboard</h1>
 
-<div class="stats">
-  <div class="card"><span>Sales today</span><strong>$1,248.50</strong><small>24 Dec</small></div>
-  <div class="card"><span>This month so far</span><strong>$28,430.00</strong><small>1–24 Dec</small></div>
-  <div class="card"><span>Last month</span><strong>$34,120.00</strong><small>November, full month</small></div>
-  <div class="card"><span>Orders today</span><strong>86</strong><small>24 Dec</small></div>
-  <div class="card"><span>Low stock items</span><strong>2</strong><small>Need restocking</small></div>
-</div>
+@if (data(); as d) {
+  <div class="stats">
+    <div class="card"><span>Sales today</span><strong>{{ d.summary.todayCents / 100 | currency }}</strong><small>Today</small></div>
+    <div class="card"><span>This month so far</span><strong>{{ d.summary.monthCents / 100 | currency }}</strong><small>Up to today</small></div>
+    <div class="card"><span>Last month</span><strong>{{ d.summary.lastMonthCents / 100 | currency }}</strong><small>Full month</small></div>
+    <div class="card"><span>Orders today</span><strong>{{ d.summary.todayOrders }}</strong><small>Today</small></div>
+    <div class="card"><span>Low stock items</span><strong>{{ d.lowStock.length }}</strong><small>Need restocking</small></div>
+  </div>
 
-<div class="panels">
-  <section class="card">
-    <h2>Latest sales</h2>
-    <table>
-      <tr><th>Order</th><th>Time</th><th>Payment</th><th>Total</th></tr>
-      <tr><td>#1086</td><td>14:32</td><td>Card</td><td>$14.85</td></tr>
-      <tr><td>#1085</td><td>14:18</td><td>Cash</td><td>$6.50</td></tr>
-      <tr><td>#1084</td><td>13:57</td><td>Card</td><td>$22.00</td></tr>
-      <tr><td>#1083</td><td>13:40</td><td>Cash</td><td>$9.75</td></tr>
-      <tr><td>#1082</td><td>13:12</td><td>Card</td><td>$31.20</td></tr>
-    </table>
-  </section>
+  <div class="panels">
+    <section class="card">
+      <h2>Latest sales</h2>
+      <table>
+        <tr><th>Order</th><th>Date and time</th><th>Total</th></tr>
+        @for (sale of d.latest; track sale.receiptNo) {
+          <tr>
+            <td>#{{ sale.receiptNo }}</td>
+            <td>{{ sale.createdAt }}</td>
+            <td>{{ sale.totalCents / 100 | currency }}</td>
+          </tr>
+        } @empty {
+          <tr><td colspan="3">No sales yet.</td></tr>
+        }
+      </table>
+    </section>
 
-  <section class="card">
-    <h2>Low stock</h2>
-    <table>
-      <tr><th>Product</th><th>Left</th></tr>
-      <tr><td>Muffin</td><td>4</td></tr>
-      <tr><td>Salad</td><td>9</td></tr>
-    </table>
-  </section>
-</div>
+    <section class="card">
+      <h2>Low stock</h2>
+      <table>
+        <tr><th>Product</th><th>Left</th></tr>
+        @for (p of d.lowStock; track p.name) {
+          <tr><td>{{ p.name }}</td><td>{{ p.stockQty }}</td></tr>
+        } @empty {
+          <tr><td colspan="2">Nothing is running low.</td></tr>
+        }
+      </table>
+    </section>
+  </div>
+}

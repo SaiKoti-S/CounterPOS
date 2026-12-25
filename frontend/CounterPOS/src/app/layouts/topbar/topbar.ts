@@ -10,11 +10,10 @@ import { Auth } from '../../core/services/auth';
   templateUrl: './topbar.html',
 })
 export class Topbar {
-  private auth = inject(Auth);
   private router = inject(Router);
+  protected readonly auth = inject(Auth);
 
   logout() {
-    this.auth.logout();
-    this.router.navigate(['/login']);
+    this.auth.logout().subscribe(() => this.router.navigate(['/login']));
   }
 }

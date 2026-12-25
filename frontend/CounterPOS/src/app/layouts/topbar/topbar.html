@@ -4,7 +4,9 @@
 </div>
 
 <div class="right">
-  <span>Alex Kim</span>
+  @if (auth.user(); as user) {
+    <span>{{ user.fullName }}</span>
+  }
   <button type="button" class="icon" popovertarget="user-menu" aria-label="Account options">⋮</button>
 </div>
 

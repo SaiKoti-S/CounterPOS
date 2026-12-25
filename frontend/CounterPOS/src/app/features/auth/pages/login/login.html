@@ -13,7 +13,9 @@
     @if (form.controls.password.touched && form.controls.password.invalid) {
       <p class="error" role="alert">Enter your password.</p>
     }
-
+    @if (error()) {
+      <p class="error" role="alert">{{ error() }}</p>
+    }
     <button type="submit">Sign in</button>
   </form>
 </main>
